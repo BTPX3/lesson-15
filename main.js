@@ -14,8 +14,10 @@ const userObj = {
   },
 };
 
+console.log(userObj);
 console.log(userObj.firstName);
 console.log(userObj.lastName);
+console.log(userObj.fullName());
 
 /*
  * Завдання 2. defUpperStr(str) повертає рядок у верхньому регістрі.
@@ -51,6 +53,8 @@ function evenFn(n) {
 }
 
 console.log(evenFn(10));
+console.log(evenFn(15));
+console.log(evenFn(-5));
 
 function oddFn(n) {
   const arr = [];
@@ -71,6 +75,9 @@ function oddFn(n) {
 }
 
 console.log(oddFn(10));
+console.log(oddFn(15));
+console.log(oddFn(-5));
+
 /*
  * Завдання 4. weekFn(n) використовує switch для числових цілих днів 1..7.
  * Для дробу, рядка або числа поза межами повертається null.
@@ -98,6 +105,9 @@ function weekFn(n) {
 }
 
 console.log(weekFn(5));
+console.log(weekFn('2'));
+console.log(weekFn(9));
+
 /*
  * Завдання 5. ageClassification(n) використовує читабельний if/else.
  * < 0 → null; 0..24 → 'Дитинство'; >24..44 → 'Молодість';
@@ -141,6 +151,7 @@ console.log(ageClassification(24) === 'Дитинство');    // true
 console.log(ageClassification(24.01) === 'Молодість'); // true
 console.log(ageClassification(122) === 'Рекорд');      // true
 console.log(ageClassification(122.01) === null);       // true
+
 /*
  * Завдання 6. mainFunc(a, b, cb) перевіряє тип cb; якщо це не функція,
  * повертає false, інакше повертає cb(a, b). Додати cbRandom, cbPow, cbAdd.
